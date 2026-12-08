@@ -2,7 +2,7 @@
 
 ```text
 arian nabil — with great technology comes great responsibility. information systems engineering student exploring software, networking & cybersecurity
-location    sakarya/turkey
+location  
 ```
 
 ### `~ $ ls projects --sort=stars`
