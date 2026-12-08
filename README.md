@@ -2,7 +2,7 @@
 
 ```text
 arian nabil — with great technology comes great responsibility. information systems engineering student exploring software, networking & cybersecurity
-location  
+ 
 ```
 
 ### `~ $ ls projects --sort=stars`
@@ -39,4 +39,3 @@ contributions  24 (last 12 months)
 
 <a href="https://github.com/herrpo">GitHub</a>
 
-<sub>Plain Terminal · every line is real data · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=herrpo">GitSkins</a></sub>
