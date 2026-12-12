@@ -14,6 +14,7 @@
 | [**Hospital-Management-System**](https://github.com/herrpo/Hospital-Management-System) | Console-based hospital system built from scratch using custom linked lists, stacks, queues, trees, and hash tables. | `C++` `Data Structures` |
 | [**Pixel-Pet**](https://github.com/herrpo/Pixel-Pet) | Interactive virtual companion featuring real-time state management and an animated console UI. | `C++` `CLI` |
 | [**webtek-ilan-panosu**](https://github.com/herrpo/webtek-ilan-panosu) | Web-based classifieds and listing board application. | `HTML` `CSS` `JavaScript` |
+| [**bsat-kulup-sunucu**](https://github.com/herrpo/bsat-kulup-sunucu) | Automated Linux club announcement server with Nginx custom port routing, cron scheduling, and tar.gz backup scripts. | `Linux` `Bash` `Nginx` |
 
 ### `~ $ cat stack.txt`
 
