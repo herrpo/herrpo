@@ -16,6 +16,12 @@
 | [**webtek-ilan-panosu**](https://github.com/herrpo/webtek-ilan-panosu) | Web-based classifieds and listing board application. | `HTML` `CSS` `JavaScript` |
 | [**bsat-kulup-sunucu**](https://github.com/herrpo/bsat-kulup-sunucu) | Automated Linux club announcement server with Nginx custom port routing, cron scheduling, and tar.gz backup scripts. | `Linux` `Bash` `Nginx` |
 
+### `~ $ git log --contributions`
+
+| Repository / Project | Contribution | Tech Stack |
+| :--- | :--- | :--- |
+| **[CodeSnap](https://github.com/ProstoAndriuha/codesnap)** | Added a Firefox MV3 build and testing guide to the contributor docs ([PR #212](https://github.com/ProstoAndriuha/codesnap/pull/212), merged) | `Markdown` `Firefox` `Node.js` |
+
 ### `~ $ cat stack.txt`
 
 ### `~ $ ./stats.sh`
